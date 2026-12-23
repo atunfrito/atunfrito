@@ -40,8 +40,11 @@ a font manager for windows 10 and 11. switch fonts off without deleting them, in
 
 </td>
 </tr>
+</table>
+
+<table align="center">
 <tr>
-<td colspan="2" valign="top">
+<td width="415" valign="top">
 
 <img src="icons/tuna-pdf.svg" width="52" align="right" alt="">
 
