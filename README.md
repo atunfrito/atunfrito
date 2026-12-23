@@ -40,6 +40,20 @@ a font manager for windows 10 and 11. switch fonts off without deleting them, in
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+<img src="icons/tuna-pdf.svg" width="52" align="right" alt="">
+
+**[tuna&#8209;pdf](https://github.com/atunfrito/tuna-pdf)**
+
+a fast pdf reader and editor for windows 10 and 11. annotate, sign, reorder pages and black things out for real, without uploading anything.
+
+[![release](https://img.shields.io/github/v/release/atunfrito/tuna-pdf?style=flat-square&label=release&color=c8102e)](https://github.com/atunfrito/tuna-pdf/releases/latest)
+[![downloads](https://img.shields.io/github/downloads/atunfrito/tuna-pdf/total?style=flat-square&label=downloads&color=241e18)](https://github.com/atunfrito/tuna-pdf/releases)
+
+</td>
+</tr>
 </table>
 
 <table>
@@ -92,6 +106,7 @@ sin cuentas, sin anuncios, sin telemetría. todo funciona en tu ordenador y el c
 
 - [**tuna-dlp**](https://github.com/atunfrito/tuna-dlp): pega un enlace, elige qué quieres y dale a descargar. yt-dlp y ffmpeg, con botones.
 - [**tuna-fonts**](https://github.com/atunfrito/tuna-fonts): todas tus fuentes en un sitio. desactívalas sin borrarlas e instala nuevas con un clic.
+- [**tuna-pdf**](https://github.com/atunfrito/tuna-pdf): abre tus PDF en un segundo, más o menos. anota, firma, ordena páginas y tacha de verdad, sin subir nada.
 
 </details>
 
