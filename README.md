@@ -15,7 +15,7 @@ each one does one job, looks nice doing it and stays out of your way.
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" width="50%" valign="top">
 
 <img src="icons/tuna-dlp.svg" width="52" align="right" alt="">
 
@@ -27,7 +27,7 @@ a simple windows app for yt-dlp and ffmpeg. paste a link, pick what you want, pr
 [![downloads](https://img.shields.io/github/downloads/atunfrito/tuna-dlp/total?style=flat-square&label=downloads&color=241e18)](https://github.com/atunfrito/tuna-dlp/releases)
 
 </td>
-<td width="50%" valign="top">
+<td colspan="2" width="50%" valign="top">
 
 <img src="icons/tuna-fonts.svg" width="52" align="right" alt="">
 
@@ -40,11 +40,10 @@ a font manager for windows 10 and 11. switch fonts off without deleting them, in
 
 </td>
 </tr>
-</table>
-
-<table align="center">
+<tr></tr>
 <tr>
-<td width="415" valign="top">
+<td width="25%"></td>
+<td colspan="2" width="50%" valign="top">
 
 <img src="icons/tuna-pdf.svg" width="52" align="right" alt="">
 
@@ -56,6 +55,7 @@ a fast pdf reader and editor for windows 10 and 11. annotate, sign, reorder page
 [![downloads](https://img.shields.io/github/downloads/atunfrito/tuna-pdf/total?style=flat-square&label=downloads&color=241e18)](https://github.com/atunfrito/tuna-pdf/releases)
 
 </td>
+<td width="25%"></td>
 </tr>
 </table>
 
